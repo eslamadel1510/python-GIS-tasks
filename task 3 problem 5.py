@@ -1,9 +1,11 @@
-##5- Write a program to calculate the total grade for 5 students The grades are as following
-##Each student has different number of subjects. Therefore, it is required to receive the number of subjects and the result of the student for each subject.
-##The user should enter the result of each subject as percentage %).
-##Note: the total result of each student is the average of all the subjects
-##New: Find the number of students whose grade is more tharaverage
-
+#Task 3 - Problem 5
+#write a program to calculate the total grade for 5 students.
+#The grades are as following:
+#result in % - Less than 50 : fail, 50 to 65 : pass, 65 to 75 : good, 75 to 85 : Very good, 85 to 100 : Excellent
+#Each student has different number of subjects. Therefore, it is required to receive the number of subjects and the result of the student for each subject. (The user should enter the result of each subject as percentage %).
+#Note: the total result of each student is the average of all the subjects.
+#New: Find the number of students whose grade is more than average
+#screenshot: task 3 problem 5.jpg
 
 averages = []
 for i in range (1,6):
@@ -11,7 +13,7 @@ for i in range (1,6):
     if x <= 0:
         print('no Subject')
         continue
-    
+
     t = []
     for j in range (x):
         y = int(input('Enter result % of subject ' +str(j + 1)+ ' = '))
@@ -33,7 +35,7 @@ for i in range (1,6):
 
     print(grade)
 
-if len(averages)> 0:    
+if len(averages) > 0:
     total_average = sum(averages)/len(averages)
     above = []
     for a in averages:
@@ -41,4 +43,4 @@ if len(averages)> 0:
             above.append(a)
     print(len(above))
 else:
-    print (0)
+    print(0)
